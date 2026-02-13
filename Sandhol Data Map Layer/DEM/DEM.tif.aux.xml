@@ -1,0 +1,30 @@
+<PAMDataset>
+  <Metadata>
+    <MDI key="DataType">Generic</MDI>
+  </Metadata>
+  <Metadata domain="Esri">
+    <MDI key="PyramidResamplingType">NEAREST</MDI>
+  </Metadata>
+  <PAMRasterBand band="1">
+    <Histograms>
+      <HistItem>
+        <HistMin>512</HistMin>
+        <HistMax>948</HistMax>
+        <BucketCount>256</BucketCount>
+        <IncludeOutOfRange>1</IncludeOutOfRange>
+        <Approximate>0</Approximate>
+        <HistCounts>8|8|33|22|89|139|51|106|91|92|38|62|74|35|73|58|66|21|52|49|27|50|55|55|17|44|47|21|55|60|61|32|65|51|41|78|101|60|153|213|356|140|336|253|168|359|406|375|156|245|259|110|209|158|163|74|156|146|65|125|118|127|61|139|121|51|115|121|57|114|118|105|59|125|113|54|79|114|101|45|97|117|52|97|107|110|68|117|107|47|122|112|113|58|112|125|68|128|119|69|124|144|148|89|158|154|70|149|150|158|77|139|127|80|143|139|127|53|133|139|75|129|123|129|72|140|136|60|126|135|48|135|137|107|59|115|114|73|119|113|105|60|110|122|55|104|99|84|58|95|93|41|92|93|82|48|85|73|33|75|89|30|83|87|69|35|77|95|29|52|73|70|38|73|61|35|59|68|46|39|46|63|32|65|51|49|23|54|60|29|56|40|28|31|56|46|19|33|35|15|37|39|29|21|39|31|20|39|30|38|12|24|25|14|32|23|27|10|31|12|6|21|16|8|22|13|9|2|14|11|9|16|9|8|7|13|5|3|5|8|7|1|4|1|1|3|2|8|3|2|0|0|1|1|0|1</HistCounts>
+      </HistItem>
+    </Histograms>
+    <Metadata>
+      <MDI key="RepresentationType">THEMATIC</MDI>
+      <MDI key="STATISTICS_COVARIANCES">8605.045522428623</MDI>
+      <MDI key="STATISTICS_MAXIMUM">948</MDI>
+      <MDI key="STATISTICS_MEAN">676.41095681367</MDI>
+      <MDI key="STATISTICS_MINIMUM">512</MDI>
+      <MDI key="STATISTICS_SKIPFACTORX">1</MDI>
+      <MDI key="STATISTICS_SKIPFACTORY">1</MDI>
+      <MDI key="STATISTICS_STDDEV">92.763384599898</MDI>
+    </Metadata>
+  </PAMRasterBand>
+</PAMDataset>
